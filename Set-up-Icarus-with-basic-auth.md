@@ -13,15 +13,17 @@ You can set up thin Icarus UI over your `cardano-wallet` in just a few simple st
 
 
 ## Without basic authentication (not recommended)
+> :warning: It is not really recommended because whole world will have access to your [cardano-wallet](https://github.com/input-output-hk/cardano-wallet) without any sort of authentication...  
 
-Just do:
+In any case, it is just as simple as:
 
 ```
 docker pull piotrstachyra/icarus
 docker run -d --network host --rm piotrstachyra/icarus
 ```
-Immediately you should have Icarus available on http://your-ip:4444. It is not really recommended because whole world has access to your [cardano-wallet](https://github.com/input-output-hk/cardano-wallet) now.
+Immediately you should have Icarus available on http://your-ip:4444/. :tada: 
 
+![Icarus](https://raw.githubusercontent.com/piotr-iohk/icarus/master/.github/icarus.png)
 
 ## With basic authentication (recommended)
 
@@ -95,5 +97,9 @@ docker run -d -e ICARUS_BIND_ADDR=localhost --network host --rm piotrstachyra/ic
 
 There you go! Now your Icarus should be available under http://your-ip/, but before you can use it, you will be first prompted to authenticate.
 
+![Basic auth](https://raw.githubusercontent.com/piotr-iohk/icarus/master/.github/auth.png)
 
+:point_down: 
+
+![Icarus](https://raw.githubusercontent.com/piotr-iohk/icarus/master/.github/icarus.png)
 
