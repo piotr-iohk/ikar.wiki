@@ -76,7 +76,7 @@ Add this into `http` secion:
        }
    }
 ```
-Reload nix config:
+Reload nginx config:
 
 ```
 sudo nginx -s reload
