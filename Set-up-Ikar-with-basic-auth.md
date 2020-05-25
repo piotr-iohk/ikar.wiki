@@ -1,5 +1,5 @@
 
-> :warning: Please note that Icarus is a tool for testing. It is not recommended to be used as a tool for managing your wallets!
+> :warning: Please note that Ikar is a tool for testing. It is not recommended to be used as a tool for managing your wallets!
 
 ## Set the stage
 
@@ -7,9 +7,9 @@ Perhaps you have a [cardano-node](https://github.com/input-output-hk/cardano-nod
 
 Then maybe you'd like to easily spy on your wallet to see how is it doing (best using lightweight UI)?
 
-You came to the right place cause Icarus comes in handy :heart:.
+You came to the right place cause Ikar comes in handy :heart:.
 
-You can set up thin Icarus UI over your `cardano-wallet` in just a few simple steps :tada:.
+You can set up thin Ikar UI over your `cardano-wallet` in just a few simple steps :tada:.
 
 
 ## Without basic authentication (not recommended)
@@ -21,13 +21,13 @@ In any case, it is just as simple as:
 docker pull piotrstachyra/icarus
 docker run -d --network host --rm piotrstachyra/icarus
 ```
-Immediately you should have Icarus available on http://your-ip:4444/. :tada: 
+Immediately you should have Ikar available on http://your-ip:4444/. :tada: 
 
-![Icarus](https://raw.githubusercontent.com/piotr-iohk/icarus/master/.github/icarus.png)
+![Ikar](https://raw.githubusercontent.com/piotr-iohk/icarus/master/.github/icarus.png)
 
 ## With basic authentication (recommended)
 
-Ok, Icarus does not have it's own authentication mechanism but it is extremely easy to set up using [nginx](https://nginx.org/) and `apache2-utils` (Debian, Ubuntu) or `httpd-tools` (RHEL/CentOS/Oracle Linux).
+Ok, Ikar does not have it's own authentication mechanism but it is extremely easy to set up using [nginx](https://nginx.org/) and `apache2-utils` (Debian, Ubuntu) or `httpd-tools` (RHEL/CentOS/Oracle Linux).
 
 ### Installation
 
@@ -70,7 +70,7 @@ Add this into `http` secion:
 
       location / {
            proxy_pass            http://localhost:4444/;
-           auth_basic            "Icarus";
+           auth_basic            "Ikar";
            auth_basic_user_file  htcontrol;
 
        }
@@ -82,8 +82,8 @@ Reload nginx config:
 sudo nginx -s reload
 ```
 
-### Set up Icarus
-> :information_source: Icarus likes to fly high that is why it binds to `0.0.0.0` by default. We will be serving it via nginx so we don't want it to be available like that, and that is why we tell him to bind to localhost via `ICARUS_BIND_ADDR=localhost`.
+### Set up Ikar
+> :information_source: Ikar likes to fly high that is why it binds to `0.0.0.0` by default. We will be serving it via nginx so we don't want it to be available like that, and that is why we tell him to bind to localhost via `ICARUS_BIND_ADDR=localhost`.
 
 In any case, it's just as simple as:
 
