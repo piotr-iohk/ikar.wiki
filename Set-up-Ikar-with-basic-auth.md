@@ -3,14 +3,7 @@
 
 ## Set the stage
 
-Perhaps you have a [cardano-node](https://github.com/input-output-hk/cardano-node) working as a relay node on the interwebs and you want to attach a [cardano-wallet](https://github.com/input-output-hk/cardano-wallet) to it just for fun?
-
-Then maybe you'd like to easily spy on your wallet to see how is it doing (best using lightweight UI)?
-
-You came to the right place cause Ikar comes in handy :heart:.
-
-You can set up thin Ikar UI over your `cardano-wallet` in just a few simple steps :tada:.
-
+This step-by-step describes how to set up basic authentication to the Ikar app on nginx.
 
 ## Without basic authentication (not recommended)
 > :warning: It is not really recommended because whole world will have access to your [cardano-wallet](https://github.com/input-output-hk/cardano-wallet) without any sort of authentication...  
